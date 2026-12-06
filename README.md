@@ -5,9 +5,9 @@ A collection of what is currently happening on the market — models and [sparkr
 ## Repository Structure
 
 ```
+.sparkrun/
+  registry.yaml           # sparkrun registry declaration
 recipe-registry/          # vLLM serving recipes (.yaml)
-  .sparkrun/
-    registry.yaml         # sparkrun registry declaration
 assets/
   llama-benchy-results/   # benchmark output files (.md), one per recipe
 ```
