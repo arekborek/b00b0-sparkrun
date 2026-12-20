@@ -71,6 +71,7 @@ Values are the average of per-run upper bounds (`mean + stdev`); the chisel and 
 | Recipe | Results | pp2048 c=1 | tg32 c=1 | pp2048 c=4 | tg32 c=4 |
 |--------|---------|:----------:|:--------:|:----------:|:--------:|
 | [qwen4-35b-nvfp4](https://github.com/eugr/spark-vllm-docker) | [📊](assets/llama-benchy-results/@eugr_qwen4-35b-nvfp4.md) | 6062.4 | 58.0 | 5952.7 | 112.4 |
+| [qwen4-35b-a3b-tensorfold-1x-dgx-spark](https://github.com/ursuciprian/qwen4-35b-a3b-dgx-spark) | [📊](assets/llama-benchy-results/@arek_qwen4-35b-a3b-tensorfold.md) | 4427.1 | 92.9 | 4264.1 | 67.6 |
 | [chisel-nvfp4-dflash2](https://github.com/yuanlin2004/chisel-spark-recipes) | [📊](assets/llama-benchy-results/@chisel_chisel-nvfp4-dflash2.md) | 2279.1 | 47.8 | 1810.6 | 88.0 |
 | [qwen3.8-flash-next-nvfp4-solo](https://github.com/eugr/spark-vllm-docker) | [📊](assets/llama-benchy-results/@eugr_qwen3.8-flash-next-nvfp4-solo.md) | 1735.6 | 47.6 | 1903.3 | 58.7 |
 
@@ -79,4 +80,5 @@ Values are the average of per-run upper bounds (`mean + stdev`); the chisel and 
 - [llama-benchy](https://github.com/eugr/llama-benchy) — benchmarking tool used to generate all results
 - [spark-vllm-docker](https://github.com/eugr/spark-vllm-docker) — Docker images powering the vLLM containers
 - [sparkrun](https://github.com/spark-arena/sparkrun) — recipe runner used to launch the models
+- [qwen4-35b-a3b-dgx-spark](https://github.com/ursuciprian/qwen4-35b-a3b-dgx-spark) — source of the qwen4-35b-a3b-tensorfold recipe
 - [chisel-spark-recipes](https://github.com/yuanlin2004/chisel-spark-recipes) — source of the chisel recipe used in the benchmark
