@@ -2,13 +2,13 @@
   --base-url http://gx10-d2cf:4000/v1 \
   --model unsloth/Qwen3.8-27B-NVFP4 \
   --concurrency 1 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 llama-benchy (0.4.0)
-Date: 2026-12-05 17:29:41
+Date: 2026-12-20 17:19:21
 Benchmarking model: unsloth/Qwen3.8-27B-NVFP4 at http://gx10-d2cf:4000/v1
 Concurrency levels: [1, 4]
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading text from cache: /Users/arek/.cache/llama-benchy/cc6a0b5782734ee3b9069aa3b64cc62c.txt
-Total tokens available in text corpus: 144480
+Saved text to cache: /home/neo/.cache/llama-benchy/cc6a0b5782734ee3b9069aa3b64cc62c.txt
+Total tokens available in text corpus: 144494
 Warming up...
 Warmup (User only) complete. Delta: 9 tokens (Server: 30, Local: 21)
 Warmup (System+Probe) complete. Delta: 14 tokens (Server: 36, Local context: 21, Probe: 1)
@@ -16,7 +16,7 @@ Warmup (System+Probe) complete. Delta: 14 tokens (Server: 36, Local context: 21,
 Running coherence test...
 Coherence test PASSED.
 Measuring latency using mode: api...
-Average latency (api): 4.22 ms
+Average latency (api): 2.81 ms
 Running test: pp=2048, tg=32, depth=0, concurrency=1
   Warmup (batch size 1)...
   Run 1/3 (batch size 1)...
@@ -33,25 +33,23 @@ Printing results in MD format:
 
 | model                     |        test |    t/s (total) |      t/s (req) |      peak t/s |   peak t/s (req) |       ttfr (ms) |    est_ppt (ms) |   e2e_ttft (ms) |
 |:--------------------------|------------:|---------------:|---------------:|--------------:|-----------------:|----------------:|----------------:|----------------:|
-| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c1) | 2261.14 ± 3.02 | 2261.14 ± 3.02 |               |                  |   910.26 ± 1.07 |   906.03 ± 1.07 |   910.26 ± 1.07 |
-| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c1) |   38.10 ± 5.45 |   38.10 ± 5.45 |  39.33 ± 5.62 |     39.33 ± 5.62 |                 |                 |                 |
-| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c4) | 1795.95 ± 2.27 |  453.16 ± 6.44 |               |                  | 4526.38 ± 63.45 | 4522.15 ± 63.45 | 4526.38 ± 63.45 |
-| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c4) |   82.90 ± 5.70 |   25.92 ± 3.58 | 105.33 ± 3.86 |     27.56 ± 3.78 |                 |                 |                 |
+| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c1) | 2274.36 ± 4.72 | 2274.36 ± 4.72 |               |                  |   903.58 ± 1.93 |   900.77 ± 1.93 |   903.58 ± 1.93 |
+| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c1) |  37.24 ± 10.60 |  37.24 ± 10.60 | 38.68 ± 10.75 |    38.68 ± 10.75 |                 |                 |                 |
+| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c4) | 1807.37 ± 3.26 |  455.93 ± 6.55 |               |                  | 4497.81 ± 64.03 | 4495.00 ± 64.03 | 4497.81 ± 64.03 |
+| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c4) |   86.85 ± 1.14 |   28.95 ± 5.18 | 107.33 ± 4.50 |     30.17 ± 5.24 |                 |                 |                 |
 
 llama-benchy (0.4.0)
-date: 2026-12-05 17:29:41 | latency mode: api
-
-~ took 34s 
+date: 2026-12-20 17:19:21 | latency mode: api
 ❯ uvx llama-benchy \
   --base-url http://gx10-d2cf:4000/v1 \
   --model unsloth/Qwen3.8-27B-NVFP4 \
   --concurrency 1 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 llama-benchy (0.4.0)
-Date: 2026-12-05 17:30:31
+Date: 2026-12-20 17:20:04
 Benchmarking model: unsloth/Qwen3.8-27B-NVFP4 at http://gx10-d2cf:4000/v1
 Concurrency levels: [1, 4]
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading text from cache: /Users/arek/.cache/llama-benchy/cc6a0b5782734ee3b9069aa3b64cc62c.txt
+Loading text from cache: /home/neo/.cache/llama-benchy/cc6a0b5782734ee3b9069aa3b64cc62c.txt
 Total tokens available in text corpus: 144480
 Warming up...
 Warmup (User only) complete. Delta: 9 tokens (Server: 30, Local: 21)
@@ -60,7 +58,7 @@ Warmup (System+Probe) complete. Delta: 14 tokens (Server: 36, Local context: 21,
 Running coherence test...
 Coherence test PASSED.
 Measuring latency using mode: api...
-Average latency (api): 4.15 ms
+Average latency (api): 2.69 ms
 Running test: pp=2048, tg=32, depth=0, concurrency=1
   Warmup (batch size 1)...
   Run 1/3 (batch size 1)...
@@ -75,15 +73,12 @@ Printing results in MD format:
 
 
 
-| model                     |        test |    t/s (total) |      t/s (req) |      peak t/s |   peak t/s (req) |       ttfr (ms) |    est_ppt (ms) |   e2e_ttft (ms) |
-|:--------------------------|------------:|---------------:|---------------:|--------------:|-----------------:|----------------:|----------------:|----------------:|
-| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c1) | 2251.97 ± 5.24 | 2251.97 ± 5.24 |               |                  |   914.03 ± 2.12 |   909.88 ± 2.12 |   914.03 ± 2.12 |
-| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c1) |   39.35 ± 4.03 |   39.35 ± 4.03 |  40.62 ± 4.16 |     40.62 ± 4.16 |                 |                 |                 |
-| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c4) | 1794.38 ± 5.33 |  452.74 ± 6.57 |               |                  | 4530.50 ± 64.45 | 4526.35 ± 64.45 | 4530.50 ± 64.45 |
-| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c4) |   83.27 ± 2.07 |   27.06 ± 3.61 | 106.67 ± 6.13 |     28.06 ± 3.85 |                 |                 |                 |
+| model                     |        test |    t/s (total) |      t/s (req) |     peak t/s |   peak t/s (req) |       ttfr (ms) |    est_ppt (ms) |   e2e_ttft (ms) |
+|:--------------------------|------------:|---------------:|---------------:|-------------:|-----------------:|----------------:|----------------:|----------------:|
+| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c1) | 2249.17 ± 2.18 | 2249.17 ± 2.18 |              |                  |   913.25 ± 0.58 |   910.56 ± 0.58 |   913.25 ± 0.58 |
+| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c1) |   35.70 ± 6.69 |   35.70 ± 6.69 | 35.79 ± 8.14 |     35.79 ± 8.14 |                 |                 |                 |
+| unsloth/Qwen3.8-27B-NVFP4 | pp2048 (c4) | 1796.44 ± 1.05 |  453.18 ± 6.58 |              |                  | 4524.95 ± 64.13 | 4522.26 ± 64.13 | 4524.95 ± 64.13 |
+| unsloth/Qwen3.8-27B-NVFP4 |   tg32 (c4) |   82.04 ± 1.26 |   23.68 ± 1.85 | 94.00 ± 4.90 |     24.67 ± 2.53 |                 |                 |                 |
 
 llama-benchy (0.4.0)
-date: 2026-12-05 17:30:31 | latency mode: api
-
-~ took 32s 
-❯ 
+date: 2026-12-20 17:20:04 | latency mode: api

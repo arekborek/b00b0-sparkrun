@@ -71,7 +71,7 @@ Values are the average of per-run upper bounds (`mean + stdev`); the chisel and 
 | Recipe | Results | pp2048 c=1 | tg32 c=1 | pp2048 c=4 | tg32 c=4 |
 |--------|---------|:----------:|:--------:|:----------:|:--------:|
 | [qwen4-35b-nvfp4](https://github.com/eugr/spark-vllm-docker) | [📊](assets/llama-benchy-results/@eugr_qwen4-35b-nvfp4.md) | 6062.4 | 58.0 | 5952.7 | 112.4 |
-| [chisel-nvfp4-dflash2](https://github.com/yuanlin2004/chisel-spark-recipes) | [📊](assets/llama-benchy-results/@chisel_chisel-nvfp4-dflash2.md) | 2264.2 | 43.6 | 1799.7 | 88.6 |
+| [chisel-nvfp4-dflash2](https://github.com/yuanlin2004/chisel-spark-recipes) | [📊](assets/llama-benchy-results/@chisel_chisel-nvfp4-dflash2.md) | 2279.1 | 47.8 | 1810.6 | 88.0 |
 | [qwen3.8-flash-next-nvfp4-solo](https://github.com/eugr/spark-vllm-docker) | [📊](assets/llama-benchy-results/@eugr_qwen3.8-flash-next-nvfp4-solo.md) | 1735.6 | 47.6 | 1903.3 | 58.7 |
 
 ## Acknowledgements
