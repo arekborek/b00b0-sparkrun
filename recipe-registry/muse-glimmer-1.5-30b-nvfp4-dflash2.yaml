@@ -41,6 +41,8 @@ defaults:
   gpu_memory_utilization: 0.6    # vLLM should size the cache from kv_cache_memory_bytes below; kept consistent with it
   max_model_len: 393216         # 384K; set the client (Claude Code) to 262144. The model supports 1M
   max_num_seqs: 64
+  reasoning_effort: medium       # low | medium | high | xhigh. The model default is xhigh; requests can override this
+  prefix_cache_retention_interval: 4096   # keeps sliding-window state so shared prompts and long chats are reused
   kv_cache_memory_bytes: 42949672960   # hard KV cache size: 40 GiB (24 GiB left ~67 GiB of RAM free on this Spark)
 
 command: |
@@ -56,7 +58,9 @@ command: |
     --skip-mm-profiling \
     --limit-mm-per-prompt '{"image": 4, "video": 0}' \
     --generation-config auto \
-    --kernel-config '{"linear_backend_per_quant": {"nvfp4_w4a16": "humming"}}' \
+    --default-chat-template-kwargs '{"reasoning_effort": "{reasoning_effort}"}' \
+    --prefix-cache-retention-interval {prefix_cache_retention_interval} \
+    --kernel-config '{"linear_backend_per_quant": {"nvfp4_w4a16": "humming", "nvfp4_w4a4": "humming"}}' \
     --enable-auto-tool-choice \
     --tool-call-parser muse_glimmer \
     --reasoning-parser muse_glimmer \
