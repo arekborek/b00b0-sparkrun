@@ -66,12 +66,12 @@ sparkrun list -a | grep -E "qwen3.6.*(fp8|nvfp4)"
 
 All results on a single ASUS Ascent GX10 · `pp=2048, tg=32`.
 
-Values are the average of per-run upper bounds (`mean + stdev`); the chisel and eugr rows use the max of per-run upper bounds across 2 runs, the tensorfold row across 6 runs.
+Values are the max of per-run upper bounds (`mean + stdev`), excluding clear outliers.
 
 | Recipe | Results | pp2048 c=1 | tg32 c=1 | pp2048 c=4 | tg32 c=4 |
 |--------|---------|:----------:|:--------:|:----------:|:--------:|
 | [qwen4-35b-nvfp4](https://github.com/eugr/spark-vllm-docker) | [📊](assets/llama-benchy-results/@eugr_qwen4-35b-nvfp4.md) | 6062.4 | 58.0 | 5952.7 | 112.4 |
-| [qwen4-35b-a3b-tensorfold-1x-dgx-spark](https://github.com/ursuciprian/qwen4-35b-a3b-dgx-spark) | [📊](assets/llama-benchy-results/@arek_qwen4-35b-a3b-tensorfold.md) | 4435.9 | 101.6 | 4262.6 | 69.5 |
+| [qwen4-35b-a3b-tensorfold-1x-dgx-spark](https://github.com/ursuciprian/qwen4-35b-a3b-dgx-spark) | [📊](assets/llama-benchy-results/@arek_qwen4-35b-a3b-tensorfold.md) | 4435.9 | 94.4 | 4262.6 | 69.5 |
 | [chisel-nvfp4-dflash2](https://github.com/yuanlin2004/chisel-spark-recipes) | [📊](assets/llama-benchy-results/@chisel_chisel-nvfp4-dflash2.md) | 2279.1 | 47.8 | 1810.6 | 88.0 |
 | [qwen3.8-flash-next-nvfp4-solo](https://github.com/eugr/spark-vllm-docker) | [📊](assets/llama-benchy-results/@eugr_qwen3.8-flash-next-nvfp4-solo.md) | 1735.6 | 47.6 | 1903.3 | 58.7 |
 
