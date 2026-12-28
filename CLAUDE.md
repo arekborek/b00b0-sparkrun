@@ -9,14 +9,13 @@ A registry of vLLM serving recipes for NVIDIA DGX/Blackwell hardware, paired wit
 ## Launching a recipe
 
 ```bash
-sparkrun recipe-registry/<recipe-name>.yaml
+sparkrun run recipe-registry/<recipe-name>.yaml
 ```
 
 Override any default at launch time:
 
 ```bash
-sparkrun recipe-registry/nvidia_qwen3.6-35b-a3b-nvfp4.yaml \
-  --tensor-parallel 2 \
+sparkrun run recipe-registry/muse-glimmer-1.5-30b-nvfp4-dflash2.yaml \
   --max-model-len 131072
 ```
 
@@ -44,7 +43,7 @@ Key fields and their role:
 
 | Field | Notes |
 |-------|-------|
-| `recipe_version` | Always `"1"` |
+| `recipe_version` | `"2"` (`"1"` is deprecated in sparkrun) |
 | `model` | HuggingFace model ID used by `--download-model` |
 | `container` | Docker image from `ghcr.io/spark-arena/` — use `dgx-vllm-eugr-nightly-tf5` for TF5 / DFlash builds |
 | `mods` | Ordered list of patch names applied before launch |
@@ -55,11 +54,11 @@ Key fields and their role:
 
 ## Naming conventions
 
-Recipe files: `<hf-org>_<model-slug>.<quant>.yaml`, e.g. `nvidia_qwen3.6-35b-a3b-nvfp4.yaml`.
+Recipe files: `<model>-<quant>[-<variant>].yaml` in `recipe-registry/`, e.g. `muse-glimmer-1.5-30b-nvfp4-dflash2.yaml`.
 
 Benchmark result files: identical name, `.md` extension, in `assets/llama-benchy-results/`.
 
-Prefix experimental/unstable results with `@` (e.g. `@experimental_qwen3.6-27b-fp8-dflash-512k-vllm.md`) when no corresponding stable recipe exists.
+Prefix results for recipes from other registries with `@<registry>_` (e.g. `@chisel_chisel-nvfp4-dflash2.md`).
 
 ## Architecture decisions in recipes
 
