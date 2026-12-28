@@ -45,6 +45,7 @@ sparkrun run @arek/muse-glimmer-1.5-30b-nvfp4-dflash2 --hosts localhost --solo
 sparkrun run @chisel/chisel-nvfp4-dflash2 --tp 1 --served-model-name qwen3.8-27b
 sparkrun run @eugr/qwen3.8-flash-next-nvfp4-solo --served-model-name qwen3.8-flash-next
 sparkrun run @eugr/qwen4-35b-nvfp4 --served-model-name qwen4-35b
+sparkrun run @atlas/qwen4-35b-a3b-nvfp4-dflash2 --hosts localhost
 ```
 
 Recipes run in the background — you can close the terminal after launch. Add `-v` for verbose output, and stop a recipe with `sparkrun stop`:
@@ -80,6 +81,7 @@ Values are the max of per-run upper bounds (`mean + stdev`), excluding clear out
 | Recipe | Results | pp2048 c=1 | tg32 c=1 | pp2048 c=4 | tg32 c=4 |
 |--------|---------|:----------:|:--------:|:----------:|:--------:|
 | [qwen4-35b-nvfp4](https://github.com/eugr/spark-vllm-docker) | [📊](assets/llama-benchy-results/@eugr_qwen4-35b-nvfp4.md) | 6062.4 | 58.0 | 5952.7 | 112.4 |
+| [qwen4-35b-a3b-nvfp4-dflash2](https://github.com/Atlas-Inf/sparkrun-recipes) | [📊](assets/llama-benchy-results/@atlas_qwen4-35b-a3b-nvfp4-dflash2.md) | 5078.6 | 84.7 | 5934.7 | 174.4 |
 | [qwen4-35b-a3b-tensorfold-1x-dgx-spark](https://github.com/ursuciprian/qwen4-35b-a3b-dgx-spark) | [📊](assets/llama-benchy-results/@arek_qwen4-35b-a3b-tensorfold.md) | 4435.9 | 94.4 | 4262.6 | 69.5 |
 | [muse-glimmer-1.5-30b-nvfp4-dflash2](recipe-registry/muse-glimmer-1.5-30b-nvfp4-dflash2.yaml) | [📊](assets/llama-benchy-results/muse-glimmer-1.5-30b-nvfp4-dflash2.md) | 3490.5 | 71* | 3130.8 | 64.6 |
 | [chisel-nvfp4-dflash2](https://github.com/yuanlin2004/chisel-spark-recipes) | [📊](assets/llama-benchy-results/@chisel_chisel-nvfp4-dflash2.md) | 2279.1 | 47.8 | 1810.6 | 88.0 |
@@ -94,4 +96,5 @@ Values are the max of per-run upper bounds (`mean + stdev`), excluding clear out
 - [sparkrun](https://github.com/spark-arena/sparkrun) — recipe runner used to launch the models
 - [qwen4-35b-a3b-dgx-spark](https://github.com/ursuciprian/qwen4-35b-a3b-dgx-spark) — source of the qwen4-35b-a3b-tensorfold recipe
 - [chisel-spark-recipes](https://github.com/yuanlin2004/chisel-spark-recipes) — source of the chisel recipe used in the benchmark
+- [Atlas sparkrun-recipes](https://github.com/Atlas-Inf/sparkrun-recipes) — source of the qwen4-35b-a3b-nvfp4-dflash2 recipe
 - [vLLM: Muse Glimmer 1.5](https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5) — source of the settings in the muse-glimmer-1.5 recipe
